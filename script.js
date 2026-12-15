@@ -100,9 +100,12 @@ const clienteIncompleto = {
 */
 
 // Escreva o código do Bloco 3 abaixo:
+console.log(clienteIncompleto?.endereco?.cidade)
 
-
-
+const nomeExibicao = clienteIncompleto.apelido ?? "Sem apelido"
+const pontos = clienteIncompleto.pontosFidelidade ?? 100
+console.log(nomeExibicao)
+console.log(pontos)
 
 
 /* ==========================================================================
@@ -118,5 +121,9 @@ const clienteIncompleto = {
    ========================================================================== */
 
 // Escreva o código do Bloco 4 abaixo:
-
+console.log("1. Iniciando busca no servidor...")
+setTimeout(() => {
+console.log("2. Dados recebidos do servidor com sucesso!")
+}, 2000)
+console.log("3. Interface continua responsiva enquanto aguarda...")
 
