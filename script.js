@@ -65,7 +65,7 @@ const configuracaoPadrao = {
 */
 
 // Escreva o código do Bloco 2 abaixo:
-const trilhaCompleta = [...frontendBasico,...frontendAvancado]
+const trilhaCompleta = [...frontendBasico,...frontendAvancado,"Fetch API"]
 console.log(trilhaCompleta)
 
 const configuracaoUsuario = {...configuracaoPadrao,tema : "claro"}
